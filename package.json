@@ -10,6 +10,7 @@
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/main",
     "seed": "ts-node -r tsconfig-paths/register src/seed/seed.ts",
+    "seed:page-banners": "ts-node -r tsconfig-paths/register src/seed/page-banners.ts",
     "lint": "eslint \"{src,test}/**/*.ts\" --fix"
   },
   "dependencies": {
